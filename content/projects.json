@@ -199,27 +199,27 @@
     "visual_label": "PRACTICAL LEARNING",
     "title": "TryHackMe — Advent of Cyber 2026",
     "eyebrow": "AOC-2026",
-    "status": "roadmap",
-    "date": null,
+    "status": "in-progress",
+    "date": "2026-12-01",
     "discipline": "Cybersecurity practical learning",
-    "description": "Planned 24-day learning track.",
+    "description": "24-day practical learning track in progress.",
     "approach": "One authorized challenge each evening, followed by reflection.",
-    "validation": "Not started; 0/24 recorded.",
-    "outcome": "No results claimed.",
-    "learned": "Pending assessment.",
+    "validation": "1/24 rooms completed, owner-confirmed.",
+    "outcome": "Day 1 Windows account and logon investigation and defensive reflection completed; no independent control validation.",
+    "learned": "Windows user accounts and logon investigation.",
     "tools": [
       "None recorded yet"
     ],
     "color": "violet",
     "priority": 5,
-    "card_approach": "Planned daily practice.",
-    "card_validation": "0/24 recorded complete.",
-    "card_outcome": "No evidence yet.",
+    "card_approach": "Authorized daily practice and defensive reflection.",
+    "card_validation": "1/24 recorded complete; owner-confirmed.",
+    "card_outcome": "Potential business value: investigation of suspicious sign-ins and account compromise.",
     "evidence_checks": [
       {
-        "item": "Daily labs",
-        "result": "Not started",
-        "state": "Planned"
+        "item": "Day 1 room",
+        "result": "Windows account and logon investigation completed, owner-confirmed",
+        "state": "Reported"
       }
     ],
     "example_command": ""
