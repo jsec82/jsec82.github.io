@@ -1,5 +1,12 @@
 [
   {
+    "date": "2026-12-04",
+    "label": "Post-reset Autopilot diagnostics",
+    "detail": "Learner reported completed Windows updates, assigned Autopilot profile and matching local tenant metadata; renewed enrollment and baseline enforcement remain unverified.",
+    "category": "In progress",
+    "project_slug": "md102-autopilot-esp"
+  },
+  {
     "date": "2026-11-03",
     "label": "FakeBank introductory Purple Team case completed",
     "detail": "Guided browser and Dirb exercise completed; detection, authorization and validation controls designed but not implemented.",

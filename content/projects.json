@@ -60,9 +60,9 @@
     "date": "2026-11-03",
     "discipline": "Microsoft Intune / Windows Autopilot",
     "description": "A physical Windows 11 Autopilot lab investigating Microsoft Entra join, user sign-in and Intune management.",
-    "approach": "Inspected Autopilot profile targeting, enrollment restrictions and ESP settings. Completed user-driven Windows setup, signed in with the selected lab account and verified local device trust and MDM indicators.",
-    "validation": "On 3 November 2026, the user observed AzureAdJoined = YES, DomainJoined = NO and AzureAdPrt = YES via dsregcmd. The Windows device appeared in Intune with Managed by = Microsoft Intune. These confirm Entra join, user SSO readiness and Intune MDM visibility. ESP completion has not been established.",
-    "outcome": "Core Microsoft Entra join and Intune MDM enrollment confirmed by user observation. Effective compliance and configuration policy outcomes, application enforcement and actual ESP result remain to be tested.",
+    "approach": "Inspected Autopilot profile targeting, enrollment restrictions and ESP settings. Completed user-driven Windows setup, signed in with the selected lab account and verified local device trust and MDM indicators. After a reset, resumed Autopilot provisioning and checked local tenant metadata.",
+    "validation": "On 3 November 2026, the user observed AzureAdJoined = YES, DomainJoined = NO and AzureAdPrt = YES via dsregcmd. The Windows device appeared in Intune with Managed by = Microsoft Intune. These confirm Entra join, user SSO readiness and Intune MDM visibility. ESP completion has not been established. On 4 December 2026, the learner reported an assigned Autopilot profile and matching local tenant metadata; renewed enrollment is not established.",
+    "outcome": "Historical core Entra join and Intune MDM were user-observed in November. Renewed enrollment, ESP, policy conflict resolution and baseline enforcement remain unverified.",
     "learned": "Validate the device trust state, user PRT and MDM status separately. A reachable desktop alone is insufficient; policy application requires additional per-device verification.",
     "tools": [
       "Microsoft Intune",
@@ -72,9 +72,9 @@
     ],
     "color": "blue",
     "priority": 2,
-    "card_approach": "Completed user-driven setup and checked dsregcmd plus the Intune device record.",
-    "card_validation": "Entra join, PRT and Intune MDM confirmed by user checks.",
-    "card_outcome": "ESP outcome and effective device policy status still open.",
+    "card_approach": "Reviewed historical enrollment and checked Autopilot profile assignment and local tenant metadata after reset.",
+    "card_validation": "Earlier enrollment was user-observed; matching tenant metadata reported on 4 December 2026.",
+    "card_outcome": "Renewed enrollment and baseline validation remain open.",
     "evidence_checks": [
       {
         "item": "Microsoft Entra join",
@@ -100,6 +100,11 @@
         "item": "Configuration and compliance",
         "result": "Effective policy results still pending",
         "state": "Unverified"
+      },
+      {
+        "item": "Post-reset Autopilot diagnostics (4 December 2026)",
+        "result": "Assigned profile and matching local tenant metadata reported by learner; renewed MDM enrollment not confirmed",
+        "state": "User-observed"
       }
     ],
     "example_command": "dsregcmd /status"
