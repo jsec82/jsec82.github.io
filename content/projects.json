@@ -209,21 +209,26 @@
     "discipline": "Cybersecurity practical learning",
     "description": "24-day practical learning track in progress.",
     "approach": "One authorized challenge each evening, followed by reflection.",
-    "validation": "1/24 rooms completed, owner-confirmed.",
-    "outcome": "Day 1 Windows account and logon investigation and defensive reflection completed; no independent control validation.",
-    "learned": "Windows user accounts and logon investigation.",
+    "validation": "2/24 rooms completed, owner-confirmed.",
+    "outcome": "Day 1 Windows account and logon investigation and defensive reflection completed; no independent control validation. Day 2 password security and guided defensive reflection completed; proposed controls not tested.",
+    "learned": "Windows user accounts and logon investigation. Password attack differentiation and defensive reasoning.",
     "tools": [
       "None recorded yet"
     ],
     "color": "violet",
     "priority": 5,
     "card_approach": "Authorized daily practice and defensive reflection.",
-    "card_validation": "1/24 recorded complete; owner-confirmed.",
-    "card_outcome": "Potential business value: investigation of suspicious sign-ins and account compromise.",
+    "card_validation": "2/24 recorded complete; owner-confirmed.",
+    "card_outcome": "Potential business value: investigation of suspicious sign-ins and account compromise. Proposed phishing-resistant MFA and measurable monitoring support data protection and continuity.",
     "evidence_checks": [
       {
         "item": "Day 1 room",
         "result": "Windows account and logon investigation completed, owner-confirmed",
+        "state": "Reported"
+      },
+      {
+        "item": "AOC-2026-02",
+        "result": "Password security room completed, owner-confirmed; guided theoretical reflection closed 4 December; no technical control validation",
         "state": "Reported"
       }
     ],
