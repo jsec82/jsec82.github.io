@@ -209,21 +209,31 @@
     "discipline": "Cybersecurity practical learning",
     "description": "24-day practical learning track in progress.",
     "approach": "One authorized challenge each evening, followed by reflection.",
-    "validation": "1/24 rooms completed, owner-confirmed.",
-    "outcome": "Day 1 Windows account and logon investigation and defensive reflection completed; no independent control validation.",
-    "learned": "Windows user accounts and logon investigation.",
+    "validation": "3/24 rooms completed, owner-confirmed.",
+    "outcome": "Day 1 Windows account and logon investigation and defensive reflection completed; no independent control validation. Day 2 password security and guided defensive reflection completed; proposed controls not tested. Day 3 phishing recognition, email analysis and guided defensive and business-value reflection completed; enterprise controls not tested.",
+    "learned": "Windows user accounts and logon investigation. Password attack differentiation and defensive reasoning. Phishing recognition, email analysis, social engineering and threat assessment.",
     "tools": [
       "None recorded yet"
     ],
     "color": "violet",
     "priority": 5,
     "card_approach": "Authorized daily practice and defensive reflection.",
-    "card_validation": "1/24 recorded complete; owner-confirmed.",
-    "card_outcome": "Potential business value: investigation of suspicious sign-ins and account compromise.",
+    "card_validation": "3/24 recorded complete; owner-confirmed.",
+    "card_outcome": "Potential value: suspicious sign-in investigation, data protection and continuity through proposed phishing-resistant MFA, and reduced phishing-related fraud and disruption.",
     "evidence_checks": [
       {
         "item": "Day 1 room",
         "result": "Windows account and logon investigation completed, owner-confirmed",
+        "state": "Reported"
+      },
+      {
+        "item": "AOC-2026-02",
+        "result": "Password security room completed, owner-confirmed; guided theoretical reflection closed 4 December; no technical control validation",
+        "state": "Reported"
+      },
+      {
+        "item": "AOC-2026-03",
+        "result": "Gone Phishing room completed, owner-confirmed; guided reflection closed 5 December; enterprise controls not technically validated",
         "state": "Reported"
       }
     ],
