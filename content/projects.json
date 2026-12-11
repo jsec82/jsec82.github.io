@@ -209,16 +209,16 @@
     "discipline": "Cybersecurity practical learning",
     "description": "24-day practical learning track in progress.",
     "approach": "One authorized challenge each evening, followed by reflection.",
-    "validation": "4/24 rooms completed, owner-confirmed.",
-    "outcome": "Day 1 Windows account and logon investigation and defensive reflection completed; no independent control validation. Day 2 password security and guided defensive reflection completed; proposed controls not tested. Day 3 phishing recognition, email analysis and guided defensive and business-value reflection completed; enterprise controls not tested. Day 4 Linux CLI and system investigation completed, owner-confirmed; guided defensive and business-value reflection completed; proposed controls not tested.",
-    "learned": "Windows user accounts and logon investigation. Password attack differentiation and defensive reasoning. Phishing recognition, email analysis, social engineering and threat assessment. Linux CLI, system investigation, SSH activity, capacity risks and trusted recovery (guided reflection).",
+    "validation": "5/24 rooms completed, owner-confirmed.",
+    "outcome": "Day 1 Windows account and logon investigation and defensive reflection completed; no independent control validation. Day 2 password security and guided defensive reflection completed; proposed controls not tested. Day 3 phishing recognition, email analysis and guided defensive and business-value reflection completed; enterprise controls not tested. Day 4 Linux CLI and system investigation completed, owner-confirmed; guided defensive and business-value reflection completed; proposed controls not tested. Day 5 OSINT room completed, owner-confirmed on 7 December; defensive reflection pending; no independent control validation.",
+    "learned": "Windows user accounts and logon investigation. Password attack differentiation and defensive reasoning. Phishing recognition, email analysis, social engineering and threat assessment. Linux CLI, system investigation, SSH activity, capacity risks and trusted recovery (guided reflection). OSINT public-source research.",
     "tools": [
       "None recorded yet"
     ],
     "color": "violet",
     "priority": 5,
     "card_approach": "Authorized daily practice and defensive reflection.",
-    "card_validation": "4/24 recorded complete; owner-confirmed.",
+    "card_validation": "5/24 recorded complete; owner-confirmed.",
     "card_outcome": "Potential value: data protection, continuity and reduced incident impact through proposed identity, monitoring and recovery controls.",
     "evidence_checks": [
       {
@@ -239,6 +239,11 @@
       {
         "item": "AOC-2026-04",
         "result": "Linux CLI room completed, owner-confirmed; guided reflection closed 6 December; proposed controls not technically validated",
+        "state": "Reported"
+      },
+      {
+        "item": "AOC-2026-05",
+        "result": "OSINT room completed, owner-confirmed on 7 December; defensive reflection pending; no independent control validation",
         "state": "Reported"
       }
     ],
