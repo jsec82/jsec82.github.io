@@ -17,7 +17,7 @@ The homepage presents a clear learning journey, four Microsoft Core Focus Areas,
 ## Security and data integrity
 - CSP restricts resources to the origin. No external runtime libraries, analytics, accounts or contact forms.
 - Custom domain, canonical metadata, sitemap, robots and GitHub Pages CNAME are preserved.
-- SC-900 and TryHackMe Pre Security are learner-reported, MD-102 is an active exam target, SC-300 is planned, and AZ-104/SC-200 are selected learning rather than claimed credentials. No completion percentage is invented.
+- SC-900 (earned 4 April 2022) and MS-900 (earned 20 May 2023) were issuer-verified on 15 December 2026 via Microsoft Learn; both displayed Active / Online Verifiable. TryHackMe Pre Security remains learner-reported, MD-102 is an active exam target, SC-300 is planned, and AZ-104/SC-200 are selected learning rather than claimed credentials. No completion percentage is invented.
 - Sanitized project outputs keep user-reported observations and unresolved Intune/ESP limitations explicit.
 - Static automated security validation is not a penetration test or substitute for live HTTPS/header checks.
 

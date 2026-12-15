@@ -25,6 +25,31 @@ class DashboardTests(unittest.TestCase):
  def test_roadmap_evidence_states(self):
   for credential in ('MD-102','SC-300','AZ-900','SC-900'):self.assertIn(credential,self.roadmap)
   self.assertNotIn('100% complete',self.roadmap)
+ def test_verified_certifications_bilingual(self):
+  for loc, badge, sc_date, ms_date, verified, reported, md_date in (
+   ('','Geverifieerd','4 apr 2022','20 mei 2023','Geverifieerd op 15 december 2026','Zelfgerapporteerd','29 dec 2026'),
+   ('en/','Verified','4 Apr 2022','20 May 2023','Verified on 15 December 2026','Self-reported','29 Dec 2026')):
+   road=(DIST/loc/'roadmap/index.html').read_text(encoding='utf-8')
+   home=(DIST/loc/'index.html').read_text(encoding='utf-8')
+   for id, code, date in (('sc900','SC-900',sc_date),('ms900','MS-900',ms_date)):
+    marker='id="'+id+'"'
+    self.assertEqual(road.count(marker),1)
+    milestone=road.split(marker,1)[1].split('</article>',1)[0]
+    self.assertIn('<h2>'+code+'</h2>',milestone)
+    self.assertIn(date,milestone)
+    self.assertIn('class="pill completed">'+badge,milestone)
+    self.assertIn(verified,milestone)
+    self.assertIn('Active / Online Verifiable',milestone)
+    self.assertIn(code,home)
+   pre=road.split('id="presecurity"',1)[1].split('</article>',1)[0]
+   self.assertIn('class="pill reported">'+reported,pre)
+   md=road.split('id="md102"',1)[1].split('</article>',1)[0]
+   self.assertIn(md_date,md)
+   self.assertIn('In progress',md)
+   for page in (road,home):
+    self.assertNotIn('sharingId=',page)
+    self.assertNotIn('/api/credentials/share/',page)
+    self.assertNotIn('learn.microsoft.com/en-us/users/',page)
  def test_three_categories(self):
   self.assertEqual(self.home.count('class="group-card"'),3)
  def test_photo_only_in_small_header(self):
