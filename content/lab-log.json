@@ -8,14 +8,7 @@
   },
   {
     "date": "2026-11-03",
-    "label": "FakeBank introductory Purple Team case completed",
-    "detail": "Guided browser and Dirb exercise completed; detection, authorization and validation controls designed but not implemented.",
-    "category": "Completed",
-    "project_slug": "fakebank-attack-defend"
-  },
-  {
-    "date": "2026-11-03",
-    "label": "Entra join, PRT and Intune MDM verified",
+    "label": "Entra join, PRT and Intune MDM observed",
     "detail": "User confirmed AzureAdJoined=YES, AzureAdPrt=YES and managed by Intune; ESP and policy results still open.",
     "category": "In progress",
     "project_slug": "md102-autopilot-esp"
@@ -26,12 +19,5 @@
     "detail": "A registered physical Windows device progressed through user-driven setup.",
     "category": "In progress",
     "project_slug": "md102-autopilot-esp"
-  },
-  {
-    "date": "2026-10-25",
-    "label": "OhSINT investigation completed",
-    "detail": "Guided 7/7 questions; metadata findings and defensive design documented.",
-    "category": "Completed",
-    "project_slug": "ohsint-investigation"
   }
 ]

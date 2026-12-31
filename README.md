@@ -1,9 +1,9 @@
 # Weijden Security — Security Engineering Portfolio
 **Live URL:** https://weijdensecurity.nl/  
-**Version:** Dashboard V3, reviewed 9 November 2026
+**Version:** 2027 certification, engineering and case focus (review candidate, 31 December 2026)
 
 ## Website
-The homepage presents a clear learning journey, four Microsoft Core Focus Areas, exactly three public work categories (CTFs, Cases, Labs), and a certification/learning timeline. The original portrait is restricted to the header. All four approved public case records and their status/evidence limitations remain accessible using the original project URLs.
+The homepage prioritizes certifications, projects and cases with evidence boundaries. Six focus areas distinguish existing practical dossiers from planned Microsoft 365/AI and Purview specializations. The three planned engineering flagships and two reviewed practical/learning dossiers remain accessible; removed training challenge routes and assets are absent from this release. Historical dated release notes below describe their original releases.
 
 ## Modular, reviewable source
 - `site-src/pages/`: page-specific HTML templates (each `.tmpl` is the reviewed source of the corresponding public route). Layout and content can be adjusted without altering unrelated pages.
@@ -17,7 +17,7 @@ The homepage presents a clear learning journey, four Microsoft Core Focus Areas,
 ## Security and data integrity
 - CSP restricts resources to the origin. No external runtime libraries, analytics, accounts or contact forms.
 - Custom domain, canonical metadata, sitemap, robots and GitHub Pages CNAME are preserved.
-- SC-900 (earned 4 April 2022) and MS-900 (earned 20 May 2023) were issuer-verified on 15 December 2026 via Microsoft Learn; both displayed Active / Online Verifiable. TryHackMe Pre Security remains learner-reported, MD-102 is an active exam target, SC-300 is planned, and AZ-104/SC-200 are selected learning rather than claimed credentials. No completion percentage is invented.
+- SC-900 and MS-900 were issuer-verified on 15 December 2026. MD-102 exam pass 29 December 2026 is learner-reported; holder verification remains pending. The 2027 sequence is Security+ V8, SC-300, AB-650, then conditional SC-401. SC-500 is parked outside 2027; selective AZ-104 and SC-200 remain practical topics, not claimed credentials. No completion percentage is invented.
 - Sanitized project outputs keep user-reported observations and unresolved Intune/ESP limitations explicit.
 - Static automated security validation is not a penetration test or substitute for live HTTPS/header checks.
 

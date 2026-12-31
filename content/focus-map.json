@@ -1,8 +1,4 @@
 {
-  "ohsint-investigation": {
-    "type": "CTF / investigation",
-    "focus_areas": []
-  },
   "md102-autopilot-esp": {
     "type": "Hands-on project",
     "focus_areas": [
@@ -16,9 +12,5 @@
       "entra",
       "sentinel"
     ]
-  },
-  "fakebank-attack-defend": {
-    "type": "CTF / investigation",
-    "focus_areas": []
   }
 }
