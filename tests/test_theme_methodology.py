@@ -8,7 +8,6 @@ PAGES=[
     'contact/index.html','methodology/index.html',
     'projects/engineering/index.html','projects/engineering/endpoint.html',
     'projects/engineering/identity.html','projects/engineering/capstone.html',
-    'projects/ohsint-investigation.html','projects/fakebank-attack-defend.html',
     'projects/md102-autopilot-esp.html','projects/identity-detection-roadmap.html'
 ]
 class WebsiteReleaseTests(unittest.TestCase):
@@ -34,9 +33,11 @@ class WebsiteReleaseTests(unittest.TestCase):
             self.assertNotIn('Laatste gedocumenteerde voortgang',homepage)
             self.assertNotIn('Latest documented progress',homepage)
             self.assertEqual(homepage.count('class="group-card"'),3)
-            self.assertEqual(homepage.count('class="focus-card'),4)
+            self.assertEqual(homepage.count('class="focus-card'),6)
             self.assertIn('Security+ V8',homepage)
-            self.assertIn('AZ-900',homepage)
+            self.assertNotIn('AZ-900',homepage)
+            self.assertIn('AB-650',homepage)
+            self.assertIn('SC-401',homepage)
             self.assertIn('SC-300',homepage)
             self.assertIn('method-inline-link',homepage)
     def test_methodology_scope_and_correct_evidence_limitations(self):

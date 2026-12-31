@@ -83,7 +83,7 @@ class SecurityAuditTests(unittest.TestCase):
 
     def test_existing_local_svg_icons_are_safe(self):
         root = Path(__file__).resolve().parents[1]
-        for name in ('ctf.svg', 'case.svg', 'lab.svg'):
+        for name in ('case.svg', 'lab.svg'):
             with self.subTest(name=name):
                 self.assertEqual([], scan_asset(root/'assets'/'icons'/name))
 

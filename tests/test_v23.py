@@ -23,7 +23,7 @@ class DashboardTests(unittest.TestCase):
    self.assertIn('focus/index.html?area='+id,self.home)
    self.assertIn('data-focus-filter="'+id+'"',self.focus)
  def test_roadmap_evidence_states(self):
-  for credential in ('MD-102','SC-300','AZ-900','SC-900'):self.assertIn(credential,self.roadmap)
+  for credential in ('MD-102','Security+ V8','SC-300','AB-650','SC-401','SC-900'):self.assertIn(credential,self.roadmap)
   self.assertNotIn('100% complete',self.roadmap)
  def test_verified_certifications_bilingual(self):
   for loc, badge, sc_date, ms_date, verified, reported, md_date in (
@@ -41,11 +41,10 @@ class DashboardTests(unittest.TestCase):
     self.assertIn(verified,milestone)
     self.assertIn('Active / Online Verifiable',milestone)
     self.assertIn(code,home)
-   pre=road.split('id="presecurity"',1)[1].split('</article>',1)[0]
-   self.assertIn('class="pill reported">'+reported,pre)
    md=road.split('id="md102"',1)[1].split('</article>',1)[0]
    self.assertIn(md_date,md)
-   self.assertIn('In progress',md)
+   self.assertIn('class="pill reported">'+reported,md)
+   self.assertNotIn('class="pill completed"',md)
    for page in (road,home):
     self.assertNotIn('sharingId=',page)
     self.assertNotIn('/api/credentials/share/',page)
