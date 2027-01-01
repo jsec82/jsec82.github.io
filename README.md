@@ -17,7 +17,7 @@ The homepage prioritizes certifications, projects and cases with evidence bounda
 ## Security and data integrity
 - CSP restricts resources to the origin. No external runtime libraries, analytics, accounts or contact forms.
 - Custom domain, canonical metadata, sitemap, robots and GitHub Pages CNAME are preserved.
-- SC-900 and MS-900 were issuer-verified on 15 December 2026. MD-102 exam pass 29 December 2026 is learner-reported; holder verification remains pending. The 2027 sequence is Security+ V8, SC-300, AB-650, then conditional SC-401. SC-500 is parked outside 2027; selective AZ-104 and SC-200 remain practical topics, not claimed credentials. No completion percentage is invented.
+- SC-900 and MS-900 were issuer-verified on 15 December 2026. MD-102 exam pass 29 December 2026 is learner-reported; holder verification remains pending. The 2027 sequence is Security+ V8, SC-300, AB-650, then conditional SC-401. SSCP and SC-500 are conditional 2028 goals, outside the 2027 sequence; selective AZ-104 and SC-200 remain practical topics, not claimed credentials. No completion percentage is invented.
 - Sanitized project outputs keep user-reported observations and unresolved Intune/ESP limitations explicit.
 - Static automated security validation is not a penetration test or substitute for live HTTPS/header checks.
 
