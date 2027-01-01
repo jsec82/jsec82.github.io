@@ -14,15 +14,23 @@ class Focus2027(unittest.TestCase):
   for f in (ROOT/'content').glob('*.json'):
    self.assertIsNone(forbidden.search(f.read_text(encoding='utf-8')),str(f))
  def test_roadmap_order_status_and_focus(self):
-  for loc,parked in (('', 'Buiten 2027'),('en/', 'Beyond 2027')):
+  for loc,badge in (('', 'Voorwaardelijk'),('en/', 'Conditional')):
    road=(DIST/loc/'roadmap/index.html').read_text(encoding='utf-8')
    home=(DIST/loc/'index.html').read_text(encoding='utf-8')
    positions=[road.index(f'id="{id}"') for id in ('securityplus','sc300','ab650','sc401')]
    self.assertEqual(positions,sorted(positions))
    self.assertNotIn('id="az900"',road)
-   sc500=road.split('id="sc500"',1)[1].split('</article>',1)[0]
-   self.assertIn(parked,sc500);self.assertNotIn('class="pill completed"',sc500)
-   self.assertIn('data-track="learning" id="sc500"',road)
+   self.assertLess(road.index('id="sc401"'),road.index('id="sscp"'))
+   self.assertLess(road.index('id="sscp"'),road.index('id="sc500"'))
+   for id in ('sscp','sc500'):
+    self.assertEqual(road.count('id="'+id+'"'),1)
+    self.assertIn('data-track="certification" id="'+id+'"',road)
+    milestone=road.split('id="'+id+'"',1)[1].split('</article>',1)[0]
+    self.assertIn('2028',milestone)
+    self.assertIn('class="pill conditional">'+badge,milestone)
+    self.assertNotIn('class="pill completed"',milestone)
+   self.assertIn('SSCP',home)
+   self.assertIn('2028',home)
    for id in ('ab650','sc401'):
     self.assertIn('roadmap/index.html#'+id,home)
    work=(DIST/loc/'projects/index.html').read_text(encoding='utf-8')
